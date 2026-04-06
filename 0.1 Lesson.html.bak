@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Course Introduction &amp; Navigation</title>
+<link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" rel="stylesheet"/>
+<style>
+  body { font-family: Arial, sans-serif; background: #f5f6f7; padding: 30px; }
+
+  /* Page container */
+  .page-container { max-width: 1200px; margin: 0 auto; }
+
+  h1 { text-align: center; margin-bottom: 20px; color: #343a40; font-size: 36px; }
+  h2 { text-align: center; color:#343a40; margin-bottom: 20px; }
+
+  /* Section cards */
+  .section-card {
+    background:#fff; 
+    border:2px solid #e0e0e0; 
+    border-radius:15px; 
+    padding:30px; 
+    margin:40px 0; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05); 
+  }
+
+  /* Modules */
+  .modules-row { display: flex; justify-content: space-between; margin-bottom: 30px; flex-wrap: wrap; }
+  .module { background: #c8ccd0; color: white; flex: 1; margin: 10px; border-radius: 10px; text-align: center; padding: 20px; min-width: 200px; }
+  .module h3 { margin: 10px 0; font-size: 26px; font-weight: bold; }
+  .module p { margin: 0; font-size: 16px; font-style: italic; }
+
+  /* Lessons */
+  .lessons-row { display: flex; justify-content: space-between; margin-bottom: 30px; flex-wrap: wrap; }
+  .lesson-pillar { flex: 1; margin: 10px; display: flex; flex-direction: column; align-items: stretch; min-width: 220px; }
+  .lesson-block { background: #e9ecef; color: #212529; width: 100%; text-align: left; margin-bottom: 12px; border-radius: 8px; padding: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+  .lesson-number { font-size: 18px; font-weight: bold; display: block; }
+  .lesson-name { font-size: 15px; font-style: italic; margin-left: 5px; }
+
+  /* Foundation / Tip box */
+  .foundation-tip { margin-top: 30px; background-color: #f8f9fa; border-left: 5px solid #6c757d; padding: 20px; border-radius: 8px; font-size: 15px; }
+  .foundation-tip ul { margin-top: 10px; padding-left: 20px; }
+  .foundation-tip li { margin-bottom: 8px; }
+</style>
+</head><body><div class="page-container"><!-- Page Introduction -->
+<h2><span style="font-family: arial, helvetica, sans-serif; color: #004489; font-size: 48px;"><strong>Course Introduction &amp; Navigation</strong></span></h2>
+<p style="font-size: 18px; margin-bottom: 30px; text-align: left;"><span style="font-size: 20px;">This <strong>Intro page</strong> will be discussing three main areas to help you get oriented with the course: </span><br/><br/><span style="font-size: 20px;">1. <strong>Course Structure: </strong>How the course is organized into modules, lessons, and lesson components. </span><br/><span style="font-size: 20px;">2. <strong>Weekly Flow: </strong>The rhythm of weekly learning activities and deadlines. </span><br/><span style="font-size: 20px;">3. <strong>Navigation: </strong>How to move efficiently through the course site.</span></p>
+<hr/><!-- Section 1: Course Structure -->
+<div class="section-card">
+<h2><strong><span style="font-size: 48px;">1.</span> <span style="font-size: 32px;">Course Structure - PERS 2002</span></strong></h2>
+<p style="font-size: 18px; margin-bottom: 30px; text-align: left;">This course is structured in a clear hierarchy: there are <strong>4 modules</strong>, each module contains <strong>3 lessons</strong>, and each lesson consists of three main components: <strong>Objectives, Learning Materials, and Tasks</strong>.</p>
+<!-- Modules -->
+<div class="modules-row">
+<div class="module">
+<h3><span style="color: #202122;">Module 1</span></h3>
+<p><a href="#" style="color: #004489;"><strong>Measuring and </strong><br/><strong>Managing Risks</strong></a></p>
+</div>
+<div class="module">
+<h3><span style="color: #202122;">Module 2</span></h3>
+<p><a href="#" style="color: #004489;"><strong>Assessment of </strong><br/><strong>Existential Risks</strong></a></p>
+</div>
+<div class="module">
+<h3><span style="color: #202122;"><strong>Module 3</strong></span></h3>
+<p><a href="#" style="color: #004489;"><strong>Traditional <br/>Existential Risks</strong></a></p>
+</div>
+<div class="module">
+<h3><span style="color: #202122;">Module 4</span></h3>
+<p><a href="#" style="color: #004489;"><strong>Emerging <br/>Existential Risks</strong></a></p>
+</div>
+</div>
+<!-- Lessons pillars -->
+<div class="lessons-row">
+<div class="lesson-pillar">
+<div class="lesson-block"><span class="lesson-number">Lesson 1:</span><span class="lesson-name"><a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-40884168" rel="noopener" target="_blank">Introduction to Normal Risks</a></span></div>
+<div class="lesson-block"><span class="lesson-number">Lesson 2:</span><span class="lesson-name"><a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-40869288" rel="noopener" target="_blank">Risk Settings, Preferences, Insurance</a></span></div>
+<div class="lesson-block"><span class="lesson-number">Lesson 3:</span><span class="lesson-name"><a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-41394576" rel="noopener" target="_blank">Prevention &amp; Normal vs Existential Risks</a></span></div>
+</div>
+<div class="lesson-pillar">
+<div class="lesson-block"><span class="lesson-number">Lesson 4:</span><span class="lesson-name"><a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-42104798" rel="noopener" target="_blank">Foundations of Existential Risk</a></span></div>
+<div class="lesson-block"><span class="lesson-number">Lesson 5:</span><span class="lesson-name"><a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-40869909" rel="noopener" target="_blank">Ethics, Cultures, Perspectives</a></span></div>
+<div class="lesson-block"><span class="lesson-number">Lesson 6:</span><span class="lesson-name"><a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-40869914" rel="noopener" target="_blank">What Is Hard About Existential Risk?</a></span></div>
+</div>
+<div class="lesson-pillar">
+<div class="lesson-block"><span class="lesson-number">Lesson 7:</span><span class="lesson-name"><a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-41883392" rel="noopener" target="_blank">Natural Risks</a></span></div>
+<div class="lesson-block"><span class="lesson-number">Lesson 8:</span><span class="lesson-name"><a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-41883394" rel="noopener" target="_blank">Nuclear Risks</a></span></div>
+<div class="lesson-block"><span class="lesson-number">Lesson 9:</span><span class="lesson-name"><a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-41883406" rel="noopener" target="_blank">Climate Risks</a></span></div>
+</div>
+<div class="lesson-pillar">
+<div class="lesson-block"><span class="lesson-number">Lesson 10:</span><span class="lesson-name"><a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-42213544" rel="noopener" target="_blank">Pandemics</a></span></div>
+<div class="lesson-block"><span class="lesson-number">Lesson 11:</span><span class="lesson-name"><a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-41883410" rel="noopener" target="_blank">Artificial Intelligence</a></span></div>
+<h4 class="lesson-block"><span style="font-weight: bold; font-family: inherit;">Lesson 12</span><strong style="font-style: italic; font-family: inherit; font-size: 15px;">:</strong><span style="font-style: italic; font-family: inherit; font-size: 15px;">        <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-42157641" rel="noopener" target="_blank">Measurement and Management of X-risk from AI</a></span></h4>
+<div class="lesson-block"><span class="lesson-number">Lesson 13:</span><span class="lesson-name"><a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-41883662" rel="noopener" target="_blank">Comparing Risks &amp; Global Responses</a></span></div>
+</div>
+</div>
+<!-- Tip / Lesson Foundation -->
+<div class="foundation-tip"><span style="font-size: 19px;"><em><strong>Each lesson consists of three main parts:</strong></em></span>
+<ul>
+<li><strong>Objectives:</strong> What you should understand or be able to do by the end of the lesson.</li>
+<li><strong>Learning Materials:</strong> Articles, videos, textbook chapters, or other resources.</li>
+<li><strong>Tasks:</strong> Assignments, discussions, or activities to complete.</li>
+</ul>
+</div>
+</div>
+<hr/><!-- Section 2: Weekly Flow -->
+<div class="section-card">
+<h2><strong> <span style="font-size: 48px;">2.</span> <span style="font-size: 32px;">Weekly Flow and Deadlines</span></strong></h2>
+<div style="background-color: #f9fafb; padding: 15px; border-left: 4px solid #6c757d; margin-top: 20px; font-size: 14px; line-height: 1.5;">
+<ul>
+<li data-end="280" data-start="173"><span style="font-family: arial, helvetica, sans-serif; font-size: 19px;">Each <strong data-end="220" data-start="178">lesson is normally covered in one week</strong>, and tasks for that lesson are due within that same week.</span>
+<ul>
+<li data-end="280" data-start="173"><span style="font-family: arial, helvetica, sans-serif; font-size: 19px;">For example:</span>
+<ul>
+<li data-end="324" data-start="302"><span style="font-family: arial, helvetica, sans-serif; font-size: 19px;"><strong data-end="313" data-start="302">Week 1:</strong> Lesson 1</span></li>
+<li data-end="351" data-start="329"><span style="font-family: arial, helvetica, sans-serif; font-size: 19px;"><strong data-end="340" data-start="329">Week 2:</strong> Lesson 2</span></li>
+<li data-end="378" data-start="356"><span style="font-family: arial, helvetica, sans-serif; font-size: 19px;"><strong data-end="367" data-start="356">Week 3:</strong> Lesson 3</span></li>
+<li data-end="397" data-start="383"><span style="font-family: arial, helvetica, sans-serif; font-size: 19px;">… and so on.</span></li>
+</ul>
+</li>
+</ul>
+</li>
+<li data-end="568" data-start="510"><span style="font-family: arial, helvetica, sans-serif; font-size: 19px;">This is an <strong data-end="544" data-start="521">asynchronous course</strong>, which means you may:</span>
+<ul>
+<li data-end="623" data-start="573"><span style="font-family: arial, helvetica, sans-serif; font-size: 19px;">Complete lessons and tasks <strong data-end="620" data-start="600">at your own pace</strong>.</span></li>
+<li data-end="695" data-start="628"><span style="font-family: arial, helvetica, sans-serif; font-size: 19px;">Work ahead and finish the course in just a few weeks if you wish, though since this is the first time I am offering this course, the material in later modules/lessons may not be available in the first few weeks.</span></li>
+<li data-end="796" data-start="700"><span style="font-family: arial, helvetica, sans-serif; font-size: 19px;">Take more time on certain lessons if needed, as long as you keep assignment deadlines in mind.</span><span style="font-family: arial, helvetica, sans-serif; font-size: 19px;"></span><span style="font-family: arial, helvetica, sans-serif; font-size: 19px;"></span></li>
+</ul>
+</li>
+<li data-end="931" data-start="799" style="text-align: left;"><span style="font-family: arial, helvetica, sans-serif; font-size: 19px;">DEADLINES: The material for each lesson will be due at 11:59pm on each Friday night. In other words, assignments for Lesson 1 will be due at 11:59pm on Friday, January 16th. Complete schedule of deadlines is given as:</span></li>
+</ul>
+<table border="1" data-path-to-node="3" style="width: 72.7529%; height: 456.067px; border-collapse: collapse; border-color: #000000; border-style: solid; margin-left: auto; margin-right: auto;">
+<thead>
+<tr style="height: 30.0667px;">
+<td style="width: 13.3164%; border-color: #000000;"><strong>Week</strong></td>
+<td style="width: 27.6037%; border-color: #000000;"><strong>Lesson</strong></td>
+<td style="width: 59.0914%; border-color: #000000;"><strong>Deadline (11:59 pm on Friday)</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr style="height: 32px;">
+<td data-path-to-node="3,1,0,0" style="width: 13.3164%; border-color: #000000;"><strong>1</strong></td>
+<td data-path-to-node="3,1,1,0" style="width: 27.6037%; border-color: #000000;">Lesson 1</td>
+<td data-path-to-node="3,1,2,0" style="width: 59.0914%; border-color: #000000;">Friday, January 16</td>
+</tr>
+<tr style="height: 32px;">
+<td data-path-to-node="3,2,0,0" style="width: 13.3164%; border-color: #000000;"><strong>2</strong></td>
+<td data-path-to-node="3,2,1,0" style="width: 27.6037%; border-color: #000000;">Lesson 2</td>
+<td data-path-to-node="3,2,2,0" style="width: 59.0914%; border-color: #000000;">Friday, January 23</td>
+</tr>
+<tr style="height: 32px;">
+<td data-path-to-node="3,3,0,0" style="width: 13.3164%; border-color: #000000;"><strong>3</strong></td>
+<td data-path-to-node="3,3,1,0" style="width: 27.6037%; border-color: #000000;">Lesson 3</td>
+<td data-path-to-node="3,3,2,0" style="width: 59.0914%; border-color: #000000;">Friday, January 30</td>
+</tr>
+<tr style="height: 32px;">
+<td data-path-to-node="3,4,0,0" style="width: 13.3164%; border-color: #000000;"><strong>4</strong></td>
+<td data-path-to-node="3,4,1,0" style="width: 27.6037%; border-color: #000000;">Lesson 4</td>
+<td data-path-to-node="3,4,2,0" style="width: 59.0914%; border-color: #000000;">Friday, February 6</td>
+</tr>
+<tr style="height: 32px;">
+<td data-path-to-node="3,5,0,0" style="width: 13.3164%; border-color: #000000;"><strong>5</strong></td>
+<td data-path-to-node="3,5,1,0" style="width: 27.6037%; border-color: #000000;">Lesson 5</td>
+<td data-path-to-node="3,5,2,0" style="width: 59.0914%; border-color: #000000;">Friday, February 13</td>
+</tr>
+<tr style="height: 32px;">
+<td data-path-to-node="3,6,0,0" style="width: 13.3164%; border-color: #000000;"><strong>6</strong></td>
+<td data-path-to-node="3,6,1,0" style="width: 27.6037%; border-color: #000000;">Lesson 6</td>
+<td data-path-to-node="3,6,2,0" style="width: 59.0914%; border-color: #000000;">Friday, February 20</td>
+</tr>
+<tr style="height: 32px;">
+<td data-path-to-node="3,7,0,0" style="width: 13.3164%; border-color: #000000;"><strong>7</strong></td>
+<td data-path-to-node="3,7,1,0" style="width: 27.6037%; border-color: #000000;">Lesson 7</td>
+<td data-path-to-node="3,7,2,0" style="width: 59.0914%; border-color: #000000;">Friday, February 27</td>
+</tr>
+<tr style="height: 32px;">
+<td data-path-to-node="3,8,0,0" style="width: 13.3164%; border-color: #000000;"><strong>8</strong></td>
+<td data-path-to-node="3,8,1,0" style="width: 27.6037%; border-color: #000000;">Lesson 8</td>
+<td data-path-to-node="3,8,2,0" style="width: 59.0914%; border-color: #000000;">Friday, March 6</td>
+</tr>
+<tr style="height: 32px;">
+<td data-path-to-node="3,9,0,0" style="width: 13.3164%; border-color: #000000;"><strong>9</strong></td>
+<td data-path-to-node="3,9,1,0" style="width: 27.6037%; border-color: #000000;">Lesson 9</td>
+<td data-path-to-node="3,9,2,0" style="width: 59.0914%; border-color: #000000;">Friday, March 13</td>
+</tr>
+<tr style="height: 32px;">
+<td data-path-to-node="3,10,0,0" style="width: 13.3164%; border-color: #000000; text-align: center;"></td>
+<td data-path-to-node="3,10,1,0" style="width: 27.6037%; border-color: #000000; text-align: center;"><span style="color: #ff1f35;"><strong>Spring Break</strong></span></td>
+<td data-path-to-node="3,10,2,0" style="width: 59.0914%; border-color: #000000; text-align: center;"><span style="color: #ff1f35;"><strong>No Classes</strong></span></td>
+</tr>
+<tr style="height: 32px;">
+<td data-path-to-node="3,11,0,0" style="width: 13.3164%; border-color: #000000;"><strong>10</strong></td>
+<td data-path-to-node="3,11,1,0" style="width: 27.6037%; border-color: #000000;">Lesson 10</td>
+<td data-path-to-node="3,10,2,0" style="width: 59.0914%; border-color: #000000;">Friday, March 27</td>
+</tr>
+<tr style="height: 32px;">
+<td data-path-to-node="3,12,0,0" style="width: 13.3164%; border-color: #000000;"><strong>11</strong></td>
+<td data-path-to-node="3,12,1,0" style="width: 27.6037%; border-color: #000000;">Lesson 11</td>
+<td data-path-to-node="3,11,2,0" style="width: 59.0914%; border-color: #000000;">Friday, April 3</td>
+</tr>
+<tr style="height: 32px;">
+<td data-path-to-node="3,13,0,0" style="width: 13.3164%; border-color: #000000;"><strong>12</strong></td>
+<td data-path-to-node="3,13,1,0" style="width: 27.6037%; border-color: #000000;">Lesson 12</td>
+<td data-path-to-node="3,12,2,0" style="width: 59.0914%; border-color: #000000;">Friday, April 10</td>
+</tr>
+<tr style="height: 10px;">
+<td data-path-to-node="3,14,0,0" style="width: 13.3164%; border-color: #000000;"><strong>13</strong></td>
+<td data-path-to-node="3,14,1,0" style="width: 27.6037%; border-color: #000000;">Lesson 13</td>
+<td data-path-to-node="3,13,2,0" style="width: 59.0914%; border-color: #000000;">Friday, April 17</td>
+</tr>
+<tr>
+<td style="width: 13.3164%; border-color: #000000;"><strong>14</strong></td>
+<td style="width: 27.6037%; border-color: #000000;"><strong>Revision Week</strong></td>
+<td style="width: 59.0914%; border-color: #000000;"></td>
+</tr>
+<tr>
+<td style="width: 13.3164%; border-color: #000000; text-align: center;"></td>
+<td style="width: 27.6037%; border-color: #000000; text-align: center;"><strong><span style="color: #ff1f35;">Final Exam</span></strong></td>
+<td style="width: 59.0914%; border-color: #000000; text-align: center;"><strong><span style="color: #ff1f35;">Saturday, May 02 (5:00 pm)</span></strong></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;"><span style="font-family: arial, helvetica, sans-serif; font-size: 19px;"></span></p>
+<ul>
+<li><span style="font-family: arial, helvetica, sans-serif; font-size: 19px;">The <strong data-end="817" data-start="803">Final Exam</strong> is scheduled for the <strong data-end="866" data-start="839">last week of the course</strong>, and all students will take it that week, regardless of pacing for the rest of the course.  Students will be able to take the exam online at home with a lockdown browser at the time of their choosing within the 3 day window from 9am on Thursday, April 30th to 5pm on Saturday, May 2nd. </span></li>
+</ul>
+</div>
+</div>
+<hr/><!-- Section 3: Navigation -->
+<div class="section-card" style="text-align: right;"><!-- 3. Navigation Tools -->
+<h2><strong><span style="font-size: 48px;">3.</span> <span style="font-size: 32px;">How to Navigate the Course</span></strong></h2>
+<div style="background-color: #f9fafb; padding: 15px; border-left: 4px solid #6c757d; margin-top: 20px; font-size: 14px; line-height: 1.5;">
+<p data-end="263" data-start="150" style="text-align: left;"><span style="font-size: 19px;">This course is designed for <strong data-end="213" data-start="194">easy navigation</strong> so you can move smoothly through the materials.</span></p>
+<ul>
+<li data-end="386" data-start="266" style="text-align: left;"><span style="font-size: 19px;">Use the <strong data-end="287" data-start="274">Next Page</strong> button to move forward (for example, click <strong data-end="344" data-start="331">Next Page</strong> here to go to the <strong data-end="382" data-start="363">Course Syllabus</strong>).</span></li>
+<li data-end="470" data-start="389" style="text-align: left;"><span style="font-size: 19px;">Use the <strong data-end="414" data-start="397">Previous Page</strong> button to move backward to the page you just visited.</span></li>
+<li data-end="582" data-start="473" style="text-align: left;"><span style="font-size: 19px;">The <strong data-end="489" data-start="477">Go up to</strong> link allows you to return to the <strong data-end="548" data-start="523">main Lesson or Module</strong> where the current page belongs.</span></li>
+<li data-end="699" data-start="585" style="text-align: left;"><span style="font-size: 19px;">A <strong data-end="608" data-start="587">Table of Contents</strong> is always available to give you a full overview of the course structure and weekly flow.</span></li>
+<li style="font-size: 19px; text-align: left;"><span style="font-size: 19px;"><span style="font-size: 19px;">You may explore pages ahead, but remember to keep up with <strong data-end="898" data-start="868">weekly tasks and deadlines</strong> so you stay on track.</span></span><span style="font-size: 19px;"><span style="font-size: 19px;"></span></span></li>
+<li data-end="807" data-start="702" style="text-align: left;"><span style="font-size: 19px;">A short <strong data-end="730" data-start="710">navigation video</strong> is attached to help you become familiar with these tools before you begin.     </span><span style="font-size: 19px;"></span></li>
+</ul>
+<p data-end="807" data-start="702" style="text-align: left; padding-left: 80px;"><span style="font-size: 19px;"></span><span style="font-size: 19px;">   </span><span style="font-size: 19px;">   </span><video controls="controls" height="500" title="Navigation text" width="890">
+<source src="Navigation%20video%20-%201764912890373.mp4" type="video/mp4"/>
+</video> </p>
+</div>
+<!-- Tip Box: Navigation Quick Tip -->
+<div class="foundation-tip" style="text-align: left;"><strong>Quick Navigation Tip: </strong>Use the following<strong> <span style="color: #ff575a;">Next Page</span> </strong>button to go forward to the <span style="color: #ff575a;"><strong>Course Syllabus</strong></span>.</div>
+<footer>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; background: #f9fafc; border: 1px solid rgb(225, 228, 232); border-radius: 10px; padding: 12px 14px; margin-top: 18px; font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><!-- Left -->
+<div style="flex: 1; text-align: left;">⬅️ <strong>Previous Page:</strong> <a href="Meet Your Professor.html" rel="noopener" target="_self">Welcome to PERS_2002!</a></div>
+<!-- Center -->
+<div style="flex: 1; text-align: center;"><strong>⬆️Go Up-to:</strong> <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-41830182" rel="noopener" target="_self">Welcome Module 0</a></div>
+<!-- Right -->
+<div style="flex: 1; text-align: right;"><strong>➡️Next Page:</strong> <a href="Module 1 Introduction B1.html" rel="noopener" target="_self">0.2 Syllabus</a></div>
+</div>
+</footer><footer style="padding-left: 40px;">© 2026 Georgia State University · PERS 2002;</footer></div>
+</div></body></html>

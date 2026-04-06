@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PERS 2002: Existential Risk — Georgia State University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --sidebar-w: 300px;
+      --header-h: 56px;
+      --blue:     #1d4ed8;
+      --blue-lt:  #eff6ff;
+      --blue-mid: #3b82f6;
+      --slate-50: #f8fafc;
+      --slate-100:#f1f5f9;
+      --slate-200:#e2e8f0;
+      --slate-300:#cbd5e1;
+      --slate-400:#94a3b8;
+      --slate-500:#64748b;
+      --slate-600:#475569;
+      --slate-700:#334155;
+      --slate-800:#1e293b;
+      --slate-900:#0f172a;
+      --green:    #16a34a;
+      --green-lt: #f0fdf4;
+      --radius:   8px;
+      --shadow:   0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.06);
+    }
+
+    html, body { height: 100%; font-family: 'Inter', system-ui, sans-serif; background: var(--slate-50); color: var(--slate-800); }
+
+    /* ── LAYOUT ── */
+    .app { display: flex; height: 100vh; overflow: hidden; }
+
+    /* ── SIDEBAR ── */
+    aside {
+      width: var(--sidebar-w);
+      min-width: var(--sidebar-w);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      background: #fff;
+      border-right: 1px solid var(--slate-200);
+      z-index: 100;
+      transition: transform .25s ease;
+    }
+
+    .sidebar-header {
+      padding: 20px 18px 16px;
+      border-bottom: 1px solid var(--slate-100);
+      background: linear-gradient(135deg, #1e3a5f 0%, #1d4ed8 100%);
+      color: #fff;
+      flex-shrink: 0;
+    }
+    .sidebar-header .course-code { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; opacity: .75; }
+    .sidebar-header h1 { font-size: 17px; font-weight: 700; margin: 6px 0 2px; line-height: 1.3; }
+    .sidebar-header .uni { font-size: 11px; opacity: .7; margin-top: 4px; }
+
+    /* Progress bar */
+    .progress-wrap { padding: 12px 18px; border-bottom: 1px solid var(--slate-100); background: var(--slate-50); flex-shrink: 0; }
+    .progress-label { font-size: 11px; color: var(--slate-500); margin-bottom: 6px; display: flex; justify-content: space-between; }
+    .progress-bar { height: 4px; background: var(--slate-200); border-radius: 2px; overflow: hidden; }
+    .progress-fill { height: 100%; background: var(--blue-mid); border-radius: 2px; transition: width .4s ease; }
+
+    /* Search */
+    .search-wrap { padding: 10px 12px; border-bottom: 1px solid var(--slate-100); flex-shrink: 0; }
+    .search-input {
+      width: 100%; padding: 7px 12px; border: 1px solid var(--slate-200);
+      border-radius: var(--radius); font-size: 13px; color: var(--slate-700);
+      background: var(--slate-50); outline: none; transition: border-color .2s, box-shadow .2s;
+    }
+    .search-input:focus { border-color: var(--blue-mid); box-shadow: 0 0 0 3px rgba(59,130,246,.15); background: #fff; }
+    .search-input::placeholder { color: var(--slate-400); }
+
+    /* Nav tree */
+    .nav-tree { flex: 1; overflow-y: auto; padding: 8px 0 20px; }
+    .nav-tree::-webkit-scrollbar { width: 6px; }
+    .nav-tree::-webkit-scrollbar-thumb { background: var(--slate-200); border-radius: 3px; }
+
+    /* Module group */
+    .module-group { margin-bottom: 2px; }
+    .module-btn {
+      width: 100%; background: none; border: none; cursor: pointer;
+      display: flex; align-items: center; gap: 8px;
+      padding: 9px 18px; font-size: 12px; font-weight: 600;
+      color: var(--slate-600); text-align: left; text-transform: uppercase;
+      letter-spacing: .06em; transition: color .15s;
+    }
+    .module-btn:hover { color: var(--blue); }
+    .module-btn .chevron { width: 14px; height: 14px; margin-left: auto; flex-shrink: 0; transition: transform .2s; fill: none; stroke: currentColor; stroke-width: 2; }
+    .module-btn.open .chevron { transform: rotate(180deg); }
+
+    /* Module number badge */
+    .mod-badge {
+      width: 20px; height: 20px; border-radius: 50%;
+      background: var(--slate-100); color: var(--slate-600);
+      font-size: 10px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .module-btn.open .mod-badge { background: var(--blue-lt); color: var(--blue); }
+
+    /* Lesson list */
+    .lesson-list { overflow: hidden; max-height: 0; transition: max-height .28s ease; }
+    .lesson-list.open { max-height: 2000px; }
+
+    /* Lesson item */
+    .lesson-item { display: block; width: 100%; background: none; border: none; cursor: pointer; text-align: left; }
+    .lesson-item-inner {
+      display: flex; align-items: flex-start; gap: 8px;
+      padding: 7px 18px 7px 32px; font-size: 13px; color: var(--slate-600);
+      border-radius: 0; transition: background .12s, color .12s;
+      position: relative;
+    }
+    .lesson-item-inner:hover { background: var(--blue-lt); color: var(--blue); }
+    .lesson-item.active .lesson-item-inner { background: var(--blue-lt); color: var(--blue); font-weight: 600; }
+    .lesson-item.active .lesson-item-inner::before {
+      content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
+      background: var(--blue); border-radius: 0 2px 2px 0;
+    }
+    .lesson-check { width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid var(--slate-300); flex-shrink: 0; margin-top: 2px; transition: all .2s; }
+    .lesson-item.done .lesson-check { background: var(--green); border-color: var(--green); }
+    .lesson-item.done .lesson-check::after { content: '✓'; color: #fff; font-size: 9px; display: flex; align-items: center; justify-content: center; }
+
+    /* Sub-lesson */
+    .sublesson-item { display: block; width: 100%; background: none; border: none; cursor: pointer; text-align: left; }
+    .sublesson-item-inner {
+      display: flex; align-items: flex-start; gap: 8px;
+      padding: 5px 18px 5px 46px; font-size: 12px; color: var(--slate-500);
+      transition: background .12s, color .12s;
+      position: relative;
+    }
+    .sublesson-item-inner:hover { background: var(--blue-lt); color: var(--blue); }
+    .sublesson-item.active .sublesson-item-inner { background: var(--blue-lt); color: var(--blue); font-weight: 600; }
+    .sublesson-item.active .sublesson-item-inner::before {
+      content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
+      background: var(--blue-mid); border-radius: 0 2px 2px 0;
+    }
+
+    /* Mobile overlay */
+    .overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.4); z-index: 90; }
+
+    /* ── MAIN ── */
+    main { flex: 1; display: flex; flex-direction: column; height: 100%; overflow: hidden; }
+
+    /* Top bar */
+    .topbar {
+      height: var(--header-h); min-height: var(--header-h); display: flex; align-items: center;
+      padding: 0 20px; border-bottom: 1px solid var(--slate-200); background: #fff;
+      gap: 12px; flex-shrink: 0;
+    }
+    .hamburger { display: none; background: none; border: none; cursor: pointer; padding: 4px; color: var(--slate-500); }
+    .breadcrumb { font-size: 13px; color: var(--slate-500); display: flex; align-items: center; gap: 6px; flex: 1; min-width: 0; }
+    .breadcrumb .sep { color: var(--slate-300); }
+    .breadcrumb .current { color: var(--slate-700); font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    /* Lesson counter badge */
+    .lesson-badge {
+      padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 600;
+      background: var(--blue-lt); color: var(--blue); white-space: nowrap; flex-shrink: 0;
+    }
+
+    /* Content frame wrapper */
+    .frame-wrap { flex: 1; overflow: hidden; position: relative; }
+    #content-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+    /* Frame loading state */
+    .frame-loading {
+      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      background: var(--slate-50); z-index: 5; opacity: 1; transition: opacity .3s;
+      pointer-events: none;
+    }
+    .frame-loading.hidden { opacity: 0; }
+    .spinner { width: 32px; height: 32px; border: 3px solid var(--slate-200); border-top-color: var(--blue); border-radius: 50%; animation: spin .7s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ── BOTTOM NAV ── */
+    .bottom-nav {
+      border-top: 1px solid var(--slate-200); background: #fff;
+      padding: 12px 20px; display: flex; align-items: center; gap: 10px;
+      flex-shrink: 0;
+    }
+    .nav-btn {
+      display: flex; align-items: center; gap: 6px;
+      padding: 9px 18px; border-radius: var(--radius); font-size: 13px; font-weight: 500;
+      cursor: pointer; border: 1px solid var(--slate-200); transition: all .15s;
+      white-space: nowrap;
+    }
+    .nav-btn:disabled { opacity: .4; cursor: not-allowed; pointer-events: none; }
+    .nav-btn svg { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 2; flex-shrink: 0; }
+    .btn-prev { background: #fff; color: var(--slate-600); }
+    .btn-prev:hover:not(:disabled) { background: var(--slate-50); border-color: var(--slate-300); }
+    .btn-up { background: #fff; color: var(--slate-600); flex: 1; justify-content: center; max-width: 200px; margin: 0 auto; }
+    .btn-up:hover:not(:disabled) { background: var(--slate-50); border-color: var(--slate-300); }
+    .btn-next { background: var(--blue); color: #fff; border-color: var(--blue); margin-left: auto; }
+    .btn-next:hover:not(:disabled) { background: #1a45c0; }
+
+    /* ── WELCOME SCREEN ── */
+    .welcome {
+      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      padding: 40px; background: #fff; text-align: center; z-index: 1;
+      flex-direction: column; gap: 16px;
+    }
+    .welcome.hidden { display: none; }
+    .welcome-icon { width: 60px; height: 60px; background: var(--blue-lt); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 8px; }
+    .welcome h2 { font-size: 22px; font-weight: 700; color: var(--slate-900); }
+    .welcome p { font-size: 15px; color: var(--slate-500); max-width: 400px; line-height: 1.6; }
+    .welcome .start-btn {
+      margin-top: 8px; padding: 12px 28px; background: var(--blue); color: #fff;
+      border: none; border-radius: var(--radius); font-size: 15px; font-weight: 600;
+      cursor: pointer; transition: background .15s;
+    }
+    .welcome .start-btn:hover { background: #1a45c0; }
+
+    /* ── SEARCH RESULTS ── */
+    .search-results { padding: 6px 8px; }
+    .search-result-item {
+      padding: 8px 10px; border-radius: 6px; cursor: pointer;
+      font-size: 12px; color: var(--slate-700); transition: background .12s;
+    }
+    .search-result-item:hover { background: var(--blue-lt); color: var(--blue); }
+    .search-result-item .result-module { font-size: 10px; color: var(--slate-400); margin-bottom: 2px; }
+    .search-no-results { padding: 12px 10px; font-size: 12px; color: var(--slate-400); text-align: center; }
+    mark { background: #fef08a; border-radius: 2px; padding: 0 1px; }
+
+    /* ── MOBILE ── */
+    @media (max-width: 768px) {
+      aside { position: fixed; left: 0; top: 0; height: 100%; transform: translateX(-100%); }
+      aside.open { transform: translateX(0); }
+      .overlay.active { display: block; }
+      .hamburger { display: flex; }
+      .bottom-nav { padding: 10px 14px; gap: 8px; }
+      .nav-btn { padding: 9px 14px; font-size: 12px; }
+      .btn-up { max-width: 140px; }
+    }
+
+    /* ── PRINT ── */
+    @media print {
+      aside, .topbar, .bottom-nav { display: none; }
+      .frame-wrap { height: auto; }
+      #content-frame { position: static; height: auto; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ── SIDEBAR ── -->
+  <div class="overlay" id="overlay" onclick="closeSidebar()"></div>
+
+  <aside id="sidebar">
+    <div class="sidebar-header">
+      <div class="course-code">Georgia State University</div>
+      <h1>Existential Risk</h1>
+      <div class="uni">PERS 2002 · Public Course Site</div>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-label">
+        <span>Course progress</span>
+        <span id="progress-pct">0%</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
+    </div>
+
+    <div class="search-wrap">
+      <input type="search" class="search-input" id="search-input" placeholder="Search lessons…" autocomplete="off" oninput="handleSearch(this.value)">
+    </div>
+
+    <nav class="nav-tree" id="nav-tree">
+      <!-- rendered by JS -->
+    </nav>
+  </aside>
+
+  <!-- ── MAIN ── -->
+  <main>
+    <div class="topbar">
+      <button class="hamburger" onclick="openSidebar()" aria-label="Open menu">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+      <nav class="breadcrumb" id="breadcrumb">
+        <span>PERS 2002</span>
+      </nav>
+      <span class="lesson-badge" id="lesson-badge" style="display:none"></span>
+    </div>
+
+    <div class="frame-wrap">
+      <!-- Welcome splash -->
+      <div class="welcome" id="welcome">
+        <div class="welcome-icon">
+          <svg width="28" height="28" fill="none" stroke="#1d4ed8" stroke-width="1.8" viewBox="0 0 24 24">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <h2>PERS 2002: Existential Risk</h2>
+        <p>A Georgia State University course exploring the nature, assessment, and management of civilisation-level risks.</p>
+        <button class="start-btn" onclick="loadLesson(0)">Begin Course →</button>
+      </div>
+
+      <!-- Loading spinner -->
+      <div class="frame-loading hidden" id="frame-loading">
+        <div class="spinner"></div>
+      </div>
+
+      <iframe id="content-frame" src="about:blank" title="Course Content" onload="frameLoaded()"></iframe>
+    </div>
+
+    <!-- Bottom navigation -->
+    <div class="bottom-nav">
+      <button class="nav-btn btn-prev" id="btn-prev" onclick="navigate(-1)" disabled>
+        <svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+        Previous
+      </button>
+      <button class="nav-btn btn-up" id="btn-up" onclick="navigateUp()" disabled>
+        <svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+        Go Up
+      </button>
+      <button class="nav-btn btn-next" id="btn-next" onclick="navigate(1)" disabled>
+        Next
+        <svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </main>
+</div>
+
+<script>
+// ══════════════════════════════════════════════════════════════════
+// COURSE DATA — update file names here after running rename script
+// ══════════════════════════════════════════════════════════════════
+const COURSE = {
+  title: "PERS 2002: Existential Risk",
+  modules: [
+    {
+      id: 0,
+      title: "Module 0: Introduction & Foundation",
+      lessons: [
+        { title: "Welcome to the Course",          file: "00 Welcome to Module 1.html" },
+        { title: "0.1 Overview",                   file: "m0-l1.html" },
+        {
+          title: "0.2 Syllabus",                   file: "m0-l2-syllabus.html",
+          sub: [
+            { title: "0.2.1 Course Objectives",    file: "m0-l2-1-objectives.html" },
+            { title: "0.2.2 Course Policies",      file: "m0-l2-2-policies.html" },
+            { title: "0.2.3 Assignments",          file: "m0-l2-3-assignments.html" },
+            { title: "0.2.4 Faculty Expectations", file: "m0-l2-4-expectations.html" },
+            { title: "0.2.5 Course Schedule",      file: "m0-l2-5-schedule.html" },
+            { title: "0.2.6 Additional Resources", file: "m0-l2-6-resources.html" },
+          ]
+        },
+        { title: "0.4 Meet Your Professor",        file: "m0-l4-professor.html" },
+        { title: "0.5 Meet Your TA",               file: "m0-l5-ta.html" },
+        { title: "0.6 Book Pickup",                file: "m0-l6-books.html" },
+        { title: "0.7 Content Warning",            file: "m0-l7-content-warning.html" },
+        { title: "0.8 Course Discussions",         file: "m0-l8-discussions.html" },
+        { title: "0.9 Syllabus Quiz",              file: "m0-l9-quiz.html" },
+      ]
+    },
+    {
+      id: 1,
+      title: "Module 1: Normal vs. Existential Risks",
+      short: "Normal vs X-Risk",
+      lessons: [
+        { title: "Welcome to Module 1",              file: "m1-00-welcome.html" },
+        { title: "1.0 Lesson 1 Main Page",           file: "m1-l0-main.html" },
+        { title: "1.1 Introduction to Normal Risks", file: "m1-l1-normal-risks.html" },
+        { title: "1.2 Perceiving & Managing Risks",  file: "m1-l2-perceive-risks.html" },
+        { title: "1.3 Types of Risk Management",     file: "m1-l3-risk-management.html" },
+        { title: "1.4 Defining Existential Risks",   file: "m1-l4-existential-risks.html" },
+      ]
+    },
+    {
+      id: 2,
+      title: "Module 2: Assessment of Existential Risks",
+      short: "Assessment",
+      lessons: [
+        { title: "Welcome to Module 2",                          file: "m2-00-welcome.html" },
+        { title: "Lesson 4: Foundations of Existential Risk",   file: "m2-l4-foundations.html" },
+        { title: "Lesson 5: Ethics, Cultures & Perspectives",   file: "m2-l5-ethics.html" },
+        { title: "Lesson 6: What Makes X-Risk Hard to Manage?", file: "m2-l6-management.html" },
+      ]
+    },
+    {
+      id: 3,
+      title: "Module 3: Traditional Existential Risks",
+      short: "Traditional Risks",
+      lessons: [
+        { title: "Welcome to Module 3",     file: "m3-00-welcome.html" },
+        { title: "Lesson 7: Natural Risks", file: "m3-l7-natural.html" },
+        { title: "Lesson 8: Nuclear Risks", file: "m3-l8-nuclear.html" },
+        { title: "Lesson 9: Climate Risks", file: "m3-l9-climate.html" },
+      ]
+    },
+    {
+      id: 4,
+      title: "Module 4: Emerging Existential Risks",
+      short: "Emerging Risks",
+      lessons: [
+        { title: "Welcome to Module 4",                         file: "m4-00-welcome.html" },
+        { title: "Lesson 10: Pandemics",                        file: "m4-l10-pandemics.html" },
+        { title: "Lesson 11: Artificial Intelligence",          file: "m4-l11-ai.html" },
+        { title: "Lesson 12: Measuring AI X-Risk",              file: "m4-l12-ai-xrisk.html" },
+        { title: "Lesson 13: Comparing Risks & Global Responses", file: "m4-l13-comparing.html" },
+      ]
+    }
+  ]
+};
+
+// ══════════════════════════════════════════════════════════════════
+// STATE
+// ══════════════════════════════════════════════════════════════════
+let flatLessons = [];
+let currentIndex = -1;
+let done = new Set(JSON.parse(localStorage.getItem('pers2002-done') || '[]'));
+
+// ── Build flat list ──
+function buildFlat() {
+  flatLessons = [];
+  let idx = 0;
+  COURSE.modules.forEach((mod, mi) => {
+    mod.lessons.forEach((lesson, li) => {
+      const parentFlat = li === 0 ? null : idx - (flatLessons.filter(f => f.moduleIndex === mi).length > 0 ? flatLessons.filter(f => f.moduleIndex === mi)[0].globalIndex : 0);
+      const myIdx = idx;
+      flatLessons.push({
+        globalIndex: idx++,
+        moduleIndex: mi,
+        moduleTitle: mod.title,
+        title: lesson.title,
+        file: lesson.file,
+        parentIndex: null, // set below for sub-lessons
+        hasSub: !!(lesson.sub && lesson.sub.length)
+      });
+      if (lesson.sub) {
+        lesson.sub.forEach(sub => {
+          flatLessons.push({
+            globalIndex: idx++,
+            moduleIndex: mi,
+            moduleTitle: mod.title,
+            title: sub.title,
+            file: sub.file,
+            parentIndex: myIdx,
+            hasSub: false
+          });
+        });
+      }
+    });
+    // Fix parentIndex for first lesson of each module (no parent)
+    // already null
+  });
+  // Set parentIndex for lesson-level items (non-sub): parent = first item in module
+  COURSE.modules.forEach((mod, mi) => {
+    const modItems = flatLessons.filter(f => f.moduleIndex === mi && f.parentIndex === null);
+    const firstIdx = modItems[0]?.globalIndex;
+    modItems.forEach((item, ii) => {
+      if (ii > 0) item.parentIndex = firstIdx;
+    });
+  });
+}
+
+// ── Render sidebar ──
+function renderSidebar() {
+  const tree = document.getElementById('nav-tree');
+  let html = '';
+  COURSE.modules.forEach((mod, mi) => {
+    const isOpen = mi === 0;
+    html += `
+      <div class="module-group" id="mod-group-${mi}">
+        <button class="module-btn${isOpen ? ' open' : ''}" id="mod-btn-${mi}" onclick="toggleModule(${mi})">
+          <span class="mod-badge">${mi}</span>
+          <span style="flex:1;text-align:left">${mod.short}</span>
+          <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="lesson-list${isOpen ? ' open' : ''}" id="mod-list-${mi}">
+    `;
+    mod.lessons.forEach((lesson) => {
+      const fi = flatLessons.find(f => f.file === lesson.file && f.moduleIndex === mi);
+      if (!fi) return;
+      html += `
+        <button class="lesson-item" id="nav-${fi.globalIndex}" onclick="loadLesson(${fi.globalIndex})">
+          <div class="lesson-item-inner">
+            <span class="lesson-check" id="chk-${fi.globalIndex}"></span>
+            <span>${lesson.title}</span>
+          </div>
+        </button>
+      `;
+      if (lesson.sub) {
+        lesson.sub.forEach(sub => {
+          const si = flatLessons.find(f => f.file === sub.file && f.moduleIndex === mi);
+          if (!si) return;
+          html += `
+            <button class="sublesson-item" id="nav-${si.globalIndex}" onclick="loadLesson(${si.globalIndex})">
+              <div class="sublesson-item-inner">
+                <span class="lesson-check" id="chk-${si.globalIndex}"></span>
+                <span>${sub.title}</span>
+              </div>
+            </button>
+          `;
+        });
+      }
+    });
+    html += `</div></div>`;
+  });
+  tree.innerHTML = html;
+  updateDoneMarkers();
+}
+
+// ── Load lesson ──
+function loadLesson(index) {
+  if (index < 0 || index >= flatLessons.length) return;
+  const lesson = flatLessons[index];
+  currentIndex = index;
+
+  // Hide welcome
+  document.getElementById('welcome').classList.add('hidden');
+
+  // Show loading
+  const loading = document.getElementById('frame-loading');
+  loading.classList.remove('hidden');
+
+  // Load iframe
+  document.getElementById('content-frame').src = lesson.file;
+
+  // Breadcrumb
+  const bc = document.getElementById('breadcrumb');
+  bc.innerHTML = `
+    <span style="color:var(--slate-400)">PERS 2002</span>
+    <span class="sep">›</span>
+    <span style="color:var(--slate-500)">${COURSE.modules[lesson.moduleIndex].short}</span>
+    <span class="sep">›</span>
+    <span class="current">${lesson.title}</span>
+  `;
+
+  // Badge
+  const badge = document.getElementById('lesson-badge');
+  badge.style.display = 'inline-flex';
+  badge.textContent = `${index + 1} / ${flatLessons.length}`;
+
+  // Buttons
+  document.getElementById('btn-prev').disabled = index === 0;
+  document.getElementById('btn-next').disabled = index === flatLessons.length - 1;
+  const up = lesson.parentIndex !== null && lesson.parentIndex !== undefined;
+  document.getElementById('btn-up').disabled = !up;
+
+  // Active nav item
+  document.querySelectorAll('.lesson-item, .sublesson-item').forEach(el => {
+    el.classList.remove('active');
+  });
+  const activeEl = document.getElementById(`nav-${index}`);
+  if (activeEl) activeEl.classList.add('active');
+
+  // Open module
+  openModule(lesson.moduleIndex);
+
+  // Mark as done
+  done.add(index);
+  localStorage.setItem('pers2002-done', JSON.stringify([...done]));
+  updateDoneMarkers();
+  updateProgress();
+
+  // Scroll to active nav item
+  if (activeEl) activeEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+  // Close sidebar on mobile
+  if (window.innerWidth < 768) closeSidebar();
+}
+
+function frameLoaded() {
+  document.getElementById('frame-loading').classList.add('hidden');
+}
+
+function navigate(dir) { loadLesson(currentIndex + dir); }
+function navigateUp() {
+  const lesson = flatLessons[currentIndex];
+  if (lesson?.parentIndex != null) loadLesson(lesson.parentIndex);
+}
+
+function toggleModule(mi) {
+  const list = document.getElementById(`mod-list-${mi}`);
+  const btn = document.getElementById(`mod-btn-${mi}`);
+  const open = list.classList.toggle('open');
+  btn.classList.toggle('open', open);
+}
+function openModule(mi) {
+  const list = document.getElementById(`mod-list-${mi}`);
+  const btn = document.getElementById(`mod-btn-${mi}`);
+  if (list && !list.classList.contains('open')) {
+    list.classList.add('open');
+    btn.classList.add('open');
+  }
+}
+
+function updateProgress() {
+  const pct = Math.round((done.size / flatLessons.length) * 100);
+  document.getElementById('progress-fill').style.width = pct + '%';
+  document.getElementById('progress-pct').textContent = pct + '%';
+}
+function updateDoneMarkers() {
+  done.forEach(i => {
+    const chk = document.getElementById(`chk-${i}`);
+    const item = document.getElementById(`nav-${i}`);
+    if (chk) { chk.textContent = '✓'; chk.style.background = 'var(--green)'; chk.style.borderColor = 'var(--green)'; chk.style.color = '#fff'; chk.style.fontSize = '9px'; chk.style.display = 'flex'; chk.style.alignItems = 'center'; chk.style.justifyContent = 'center'; }
+    if (item) item.classList.add('done');
+  });
+}
+
+// ── Search ──
+function handleSearch(q) {
+  const tree = document.getElementById('nav-tree');
+  if (!q.trim()) { renderSidebar(); return; }
+  const ql = q.toLowerCase();
+  const results = flatLessons.filter(f => f.title.toLowerCase().includes(ql) || f.moduleTitle.toLowerCase().includes(ql));
+  let html = `<div class="search-results">`;
+  if (results.length === 0) {
+    html += `<div class="search-no-results">No lessons found for "${q}"</div>`;
+  } else {
+    results.forEach(f => {
+      const hi = f.title.replace(new RegExp(`(${q})`, 'gi'), '<mark>$1</mark>');
+      html += `
+        <div class="search-result-item" onclick="loadLesson(${f.globalIndex}); document.getElementById('search-input').value=''; renderSidebar();">
+          <div class="result-module">${f.moduleTitle}</div>
+          ${hi}
+        </div>`;
+    });
+  }
+  html += `</div>`;
+  tree.innerHTML = html;
+}
+
+// ── Mobile sidebar ──
+function openSidebar() {
+  document.getElementById('sidebar').classList.add('open');
+  document.getElementById('overlay').classList.add('active');
+}
+function closeSidebar() {
+  document.getElementById('sidebar').classList.remove('open');
+  document.getElementById('overlay').classList.remove('active');
+}
+
+// ── Deep link via URL hash ──
+function checkHash() {
+  const hash = location.hash.replace('#', '');
+  if (hash) {
+    const idx = parseInt(hash, 10);
+    if (!isNaN(idx) && idx >= 0 && idx < flatLessons.length) { loadLesson(idx); return; }
+    // Try file name match
+    const fi = flatLessons.findIndex(f => f.file === hash);
+    if (fi !== -1) { loadLesson(fi); return; }
+  }
+}
+
+// ── Keyboard nav ──
+document.addEventListener('keydown', e => {
+  if (document.getElementById('search-input') === document.activeElement) return;
+  if (e.key === 'ArrowRight' || e.key === 'ArrowDown') navigate(1);
+  if (e.key === 'ArrowLeft'  || e.key === 'ArrowUp')   navigate(-1);
+});
+
+// ── Init ──
+buildFlat();
+renderSidebar();
+updateProgress();
+checkHash();
+</script>
+</body>
+</html>

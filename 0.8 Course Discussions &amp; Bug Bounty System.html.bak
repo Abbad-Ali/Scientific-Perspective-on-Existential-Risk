@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>Course Discussions &amp; Bug Bounty Policy</title>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+    color: #222;
+    background: #f7f9fc;
+  }
+  h1, h2 {
+    color: #18507C;
+    border-bottom: 2px solid #d6e6f2;
+    padding-bottom: 6px;
+  }
+  h3 { color: #2c5282; }
+  
+  .box {
+    background: #eef6ff;
+    border-left: 5px solid #18507C;
+    padding: 18px;
+    margin: 25px 0;
+    border-radius: 6px;
+  }
+  
+  .bounty-box {
+    background: #fff8e6;
+    border-left: 5px solid #d69e2e;
+    padding: 18px;
+    margin: 25px 0;
+    border-radius: 6px;
+  }
+  
+  ul { margin-left: 25px; }
+  a { color: #035670; }
+</style>
+</head><body><h1>Course Discussions &amp; Bug Bounty System</h1>
+<p>To make this course more interactive, supported, and student-driven, we have created a structured set of discussion forums and a bug bounty program. Please read the details below so you know where to ask questions, how to report issues, and how to earn extra credit.</p>
+<!-- MAIN FORUM STRUCTURE -->
+<div class="box">
+<h2>Discussion Forum Structure</h2>
+<p>All course discussions are organized into four main categories that help keep questions organized and easy to find:</p>
+<h3>1. <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=discuss&amp;rcode=usgx-42643187" target="_self">Content Questions</a></h3>
+<ul>
+<li>Ask about concepts, definitions, or parts of the lesson you want clarified.</li>
+<li>Great for theory questions, examples, and deeper discussion.</li>
+</ul>
+<h3>2. <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=discuss&amp;rcode=usgx-42643209" target="_self">Logistics Questions</a></h3>
+<ul>
+<li>Deadlines</li>
+<li>Technology issues</li>
+<li>Where to find things in the course</li>
+</ul>
+<h3>3. <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=discuss&amp;rcode=usgx-42643213" target="_self">Bugs and Errors</a></h3>
+<p>Use this category to report FOR EXTRA CREDIT!!!:</p>
+<ul>
+<li>Broken or incorrect links</li>
+<li>Incorrect page numbers or dates</li>
+<li>Typos that change meaning</li>
+<li>Formatting issues</li>
+</ul>
+<h3>4. Discussion Assessments for Modules <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=discuss&amp;rcode=usgx-41842447" target="_self">0</a>, <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=discuss&amp;rcode=usgx-42553348" target="_self">1</a>, <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=discuss&amp;rcode=usgx-42553353" rel="noopener" target="_blank">2</a>, <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=discuss&amp;rcode=usgx-42692031" rel="noopener" target="_blank">3</a>, and <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=discuss&amp;rcode=usgx-42553354" rel="noopener" target="_blank">4</a>. </h3>
+<ul>
+<li>Discussions as graded assessments pertaining to certain Lessons</li>
+</ul>
+</div>
+<!-- LESSON-SPECIFIC BUGS -->
+<div class="bounty-box">
+<h2>Bug Bounty Policy (Extra Credit)</h2>
+<p>We want to improve the course continuously, and you can help. To encourage you to help us find and correct mistakes , we offer extra-credit for finding and reporting bugs that we correct.</p>
+<h3>What counts as a “bounty-eligible” bug?</h3>
+<ul>
+<li>Broken or incorrect links</li>
+<li>Incorrect due dates or wrong numbers</li>
+<li>Missing diagrams or images not loading</li>
+<li>Mislabeled headings or mix-ups between lessons</li>
+<li>Errors in content <em>that are not part of a quiz.  (We will give you extra credit for finding quiz errors, but DO NOT INCLUDE THEM IN THE DISCUSSION. EMAIL US PRIVATELY!)</em></li>
+</ul>
+<h3>What does <strong>not</strong> count?</h3>
+<ul>
+<li>Typos that do not change meaning</li>
+<li>Grammar preferences</li>
+<li>Any corrections or concerns that others have highlighted first.</li>
+<li>Any corrections or concerns that we do not act on or incorporate into the course.</li>
+</ul>
+<h3>Important Rule About Quiz Bugs</h3>
+<p><strong>Do not post quiz errors publicly.</strong> To avoid spoilers for other students:</p>
+<ul>
+<li>If you find an error in a quiz question or answer, email your Instructor/TA privately with email Subject <strong>"Building PERS 2002".</strong></li>
+<li>Quiz bugs reported publicly will not count for extra credit.  We are happy to give you extra credit for bugs in the quiz if you EMAIL US PRIVATELY.</li>
+</ul>
+<h3>How to Earn the Bounty</h3>
+<ul>
+<li>Post the bug in the correct discussion forum or sub-forum</li>
+<li>Instructor verifies it and fixes it</li>
+<li>You receive the extra credit reward</li>
+</ul>
+<h3>How Much Extra Credit</h3>
+<ul>
+<li>This will be at our discretion, with larger errors/corrections warranting more points.</li>
+<li>For smaller corrections warranting less than a whole point, we will batch them to award whole points for multiple minor corrections.</li>
+</ul>
+<p>This system helps improve the course while rewarding students who help make it better.</p>
+</div>
+<footer>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; background: #f9fafc; border: 1px solid rgb(225, 228, 232); border-radius: 10px; padding: 12px 14px; margin-top: 18px; font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><!-- Left -->
+<div style="flex: 1; text-align: left;">⬅️ <strong>Previous Page:</strong> <a href="Book Pickup Instructions.html" rel="noopener" target="_self">0.7 - Content Warning</a></div>
+<!-- Center -->
+<div style="flex: 1; text-align: center;"><strong>⬆️Go Up-to:</strong> <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-41830182" rel="noopener" target="_self">Welcome Module 0</a></div>
+<!-- Right -->
+<div style="flex: 1; text-align: right;"><strong>➡️Next Page:</strong> <a href="Course Policies.html" rel="noopener" target="_self">0.9: Syllabus Quiz</a></div>
+</div>
+</footer><footer>© 2026 Georgia State University · PERS 2002</footer></body></html>

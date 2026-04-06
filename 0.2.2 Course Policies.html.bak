@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html><head>
+<style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        color: #202122;
+        line-height: 1.6;
+        margin: 0 20px;
+        background-color: #f4f4f9;
+    }
+
+    h3, p, li {
+        font-size: 19px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+    }
+
+    table th, table td {
+        border: 1px solid #ccc;
+        padding: 10px;
+        text-align: left;
+    }
+
+    table td, table th {
+    background-color: #e9ecef; /* same color for header and all cells */
+}
+
+
+    a {
+        color: #1a73e8;
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    hr {
+        border: none;
+        border-top: 1px solid #ddd;
+        margin: 25px 0;
+    }
+
+    footer {
+        font-size: 14px;
+        text-align: center;
+        margin: 20px 0;
+        color: #555;
+    }
+
+    .nav-footer {
+        display: flex;
+        justify-content: space-between;
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 12px 14px;
+        margin-top: 18px;
+        font-size: 14px;
+    }
+
+    .nav-footer div:first-child { text-align: left; }
+    .nav-footer div:last-child { text-align: right; }
+
+    @media (max-width: 768px) {
+        .nav-footer { flex-direction: column; text-align: center; }
+        .nav-footer div { margin: 5px 0; }
+    }
+</style>
+</head><body style="color: rgb(32, 33, 34); font-family: undefined;"><p style="text-align: center;"><span style="font-size: 32px;"><strong>Course Policies</strong></span></p>
+<p><span style="font-size: 19px;">In this page, we will discuss all course policies related to the course. The policies covered include:</span></p>
+<table border="1" style="width: 100%; font-size: 19px; border-collapse: collapse; border-style: solid; border-width: 1px; height: 222.07px;">
+<tbody>
+<tr style="height: 44.4141px;">
+<td><a href="#textbooks">1. <strong>Textbooks and Readings</strong></a></td>
+<td><a href="#honesty"><strong>6. Academic Honesty</strong></a></td>
+<td><a href="#accommodations"><strong>11. Accommodations Statement</strong></a></td>
+</tr>
+<tr style="height: 44.4141px;">
+<td><a href="#enrollment"><strong>2. Enrollment &amp; VA Students Notice</strong></a></td>
+<td><a href="#campuscarry"><strong>7. Campus Carry</strong></a></td>
+<td><a href="#environment"><strong>12. Classroom Environment</strong></a></td>
+</tr>
+<tr style="height: 44.4141px;">
+<td><a href="#disabilities"><strong>3. Disabilities or Special Needs</strong></a></td>
+<td><a href="#sharing"><strong>8. Sharing of Instructor-Generated Materials</strong></a></td>
+<td><a href="#withdrawal"><strong>13. Withdrawal Policy</strong></a></td>
+</tr>
+<tr style="height: 44.4141px;">
+<td><a href="#misc"><strong>4. Miscellaneous Policies</strong></a></td>
+<td><a href="#diversity"><strong>9. Diversity, Inclusivity, and Respect</strong></a></td>
+<td><a href="#assessment"><strong>14. Student Assessment</strong></a></td>
+</tr>
+<tr style="height: 44.4141px;">
+<td><a href="#latework"><strong>5. Late Work</strong></a></td>
+<td><a href="#harassment"><strong>10. Sexual Harassment Statement</strong></a></td>
+<td><a href="#resources"><strong>15. Campus Resources</strong></a></td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<div><hr/>
+<h3 id="textbooks"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><strong>1. Textbooks and Readings</strong></span></h3>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">The required book is Ord, Toby (2020). The Precipice: Existential Risk and the Future of Humanity. London: Bloomsbury. </span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Other readings: </span></p>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Nick Bostrom (2013). ‘Existential Risk Prevention as Global Priority’. (<a href="https://existential-risk.com/concept)">https://existential-risk.com/concept)</a> </span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Thomas Inglesby &amp; David Relman (2015). ’How likely is it that biological agents will be used deliberately to cause widespread harm?’ (<a href="https://www.embopress.org/doi/full/10.15252/embr.201541674)">https://www.embopress.org/doi/full/10.15252/embr.201541674)</a> </span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Nick Bostrom (2014): Superintelligence (particularly Ch. 7-8) </span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Seth Baum (2024): Climate change, uncertainty, and global catastrophic risk (<a href="https://www.sciencedirect.com/science/article/pii/S0016328724001162)">https://www.sciencedirect.com/science/article/pii/S0016328724001162)</a> </span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">The Guardian (2023): Five ways AI might destroy the world (<a href="https://www.theguardian.com/technology/2023/jul/07/five-ways-ai-might-destroy-the">https://www.theguardian.com/technology/2023/jul/07/five-ways-ai-might-destroy-the</a> world-everyone-on-earth-could-fall-over-dead-in-the-same-second) </span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Eliezer Yudkowsky (2023) “TED Talk: Will Superintelligent AI End the World?” (<a href="https://www.youtube.com/watch?v=Yd0yQ9yxSYY)">https://www.youtube.com/watch?v=Yd0yQ9yxSYY)</a> </span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Eliezer Yudkowsky (2022) “AGI Ruin: A List of Lethalities” (<a href="https://www.lesswrong.com/posts/uMQ3cqWDPHhjtiesc/agi-ruin-a-list-of-lethalities)">https://www.lesswrong.com/posts/uMQ3cqWDPHhjtiesc/agi-ruin-a-list-of-lethalities)</a> or Stephen McAleese (2022) “Summary of `AGI Ruin: A List of Lethalities’” (<a href="https://www.lesswrong.com/posts/Wic2P2bGejbFH3Sxb/summary-of-agi-ruin-a-list-of">https://www.lesswrong.com/posts/Wic2P2bGejbFH3Sxb/summary-of-agi-ruin-a-list-of</a> lethalities) </span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Katja Grace (2024) “Survey of 2,778 AI authors: six parts in pictures” (<a href="https://blog.aiimpacts.org/p/2023-ai-survey-of-2778-six-things)">https://blog.aiimpacts.org/p/2023-ai-survey-of-2778-six-things)</a> I will distribute/post additional readings on iCollege. </span></p>
+</li>
+</ul>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><em><strong><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Supplementary readings will be posted on iCollege</span></strong></em></p>
+</li>
+</ul>
+<hr/>
+<h3 id="enrollment"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><strong>2. Enrollment &amp; VA Students Notice</strong></span></h3>
+<ul>
+<li data-end="443" data-start="229">
+<p data-end="443" data-start="231"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">If students are dropped from the course for non-payment, yet they intend to try to remain in the course, they must continue to attend class and turn in assignments (absences or missed work will not be excused).</span></p>
+</li>
+<li data-end="772" data-start="444" style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p data-end="772" data-start="446"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">The Registrar’s office drops students from iCollege at multiple junctures if they have not paid their fees, throughout the semester. Students are required to monitor whether or not they have been dropped from iCollege, especially when due dates approach, and should immediately ask the instructor to reinstate them manually.</span></p>
+</li>
+<li data-end="1070" data-start="773" style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p data-end="1070" data-start="775"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><strong data-end="791" data-start="775">VA Students:</strong> Due to University oversight of students receiving VA benefits, there is a special requirement for faithful class attendance. Absence for a ten-consecutive calendar day period must be reported to the VA Office at GSU, potentially affecting your status with the U.S. Government.</span></p>
+</li>
+<li data-end="1159" data-start="1071" style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p data-end="1159" data-start="1073"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Note: This general notice does not apply to asynchronous online courses like this one.</span></p>
+</li>
+</ul>
+<hr/>
+<h3 id="disabilities"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><strong>3. Disabilities or Special Needs</strong></span></h3>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Students can request accommodations through the Office of Disability Services / Access and Accommodations Center</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Accommodation plans must be signed and submitted to the instructor</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Students are responsible for providing approved documentation for accommodations</span></p>
+</li>
+</ul>
+<hr/>
+<h3 id="misc"><strong style="font-family: arial, helvetica, sans-serif; font-size: 19px;">4. Miscellaneous Policies</strong></h3>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Intellectual property: Instructor materials may not be shared without written permission</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Students dropped from the course for non-payment must still attend and submit assignments; absences or missed work will not be excused</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Students are responsible for monitoring their enrollment status on iCollege</span></p>
+</li>
+</ul>
+<hr/>
+<h3 id="latework"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><strong>5. Late Work</strong></span></h3>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Late weekly assignments are not accepted <strong>under any circumstances</strong> and will receive a zero.  Please work ahead so that you can complete work in advance of the deadlines, even if circumstances come up that prevent you from working on the course in the days leading up to due dates.</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Late work on essays and the presentation is not allowed without a documented excuse, at the discretion of the instructor.</span></li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Exams will be rescheduled only if:</span></p>
+<ol>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Student cannot attend due to serious illness, death in family, or required business trip</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Supporting documentation is provided</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Instructor is notified in advance if possible</span></p>
+</li>
+</ol>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Instructor may allow re-weighting of the grade among existing assignments, but only in exceptional and documented circumstances.</span></p>
+</li>
+</ul>
+<hr/>
+<h3 id="honesty"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><strong>6. Academic Honesty</strong></span></h3>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p> Abstracted from Student Handbook Student Code of Conduct “Policy on Academic Honesty” at <a href="http://codeofconduct.gsu.edu/files/2013/03/2014-2015-Section-II-Academic-Conduct-Student-Code-of-Conduct.pdf" rel="noopener" target="_blank">http://codeofconduct.gsu.edu/files/2013/03/2014-2015-Section-II-Academic-Conduct-Student-Code-of-Conduct.pdf </a></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p>Behavior consistent with College and University policies on academic honesty and treatment of members of the University community is expected of all. Cheating, plagiarizing, submitting the material for credit in more than one class, and other deceptive conduct with respect to a student’s work output will be dealt with according to the University Policy on Academic Honesty. Plagiarism and misrepresentation of work are serious offenses. Plagiarism includes, but is not limited to, taking material from any source written by another and presenting it as your own by failing to indicate full and accurate attribution to the correct author/creator. This includes marginally altering material taken from another source and calling it your own creation. Plagiarism includes materials taken from internet sources. Proper citation requires quote marks or other distinctive set-off for the material, followed directly by a reference to the source. The source details may be in the footnotes/endnotes/references section, but only listing a reference without proper indication in the text is not proper attribution and can be considered plagiarism. Misrepresentation of work includes, but is not limited to, presenting material that was prepared for another class or outside work as an original work product that was produced for this class. All work turned in for this class is represented by the student(s) to be original material prepared in fulfillment of this course’s requirements. Violation of the Academic Honesty policy will result in an F in the course and possible disciplinary action. All violations will be formally reported to the Dean’s Office. The University’s policy on academic honesty can be found at <a href="http://www2.gsu.edu/~wwwfhb/sec409.html">http://www2.gsu.edu/~wwwfhb/sec409.html</a></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">You may not use generative AI for any of your assignments unless explicitly permitted by assignment instructions.  Use of generative AI except where explicitly permitted constitutes cheating, leading to a grade of zero on either the assignment or the course at the instructor's discretion.</li>
+</ul>
+<h3 id="campuscarry"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><strong>7. Campus Carry</strong></span></h3>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Concealed carry laws apply on university property; students must be aware of legal responsibilities</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Failure to comply may result in misdemeanor charges and violation of Student Code of Conduct</span></p>
+</li>
+</ul>
+<hr/>
+<h3 id="sharing"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><strong>8. Sharing of Instructor-Generated Materials</strong></span></h3>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Selling, sharing, publishing, presenting, or distributing instructor-prepared course materials for commercial purposes is prohibited</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Explicit written permission from the instructor is required for any use outside the course</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Prohibited sites include Chegg, Course Hero, OneClass, Stuvia, StuDocu, and similar</span></p>
+</li>
+</ul>
+<hr/>
+<h3 id="diversity"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><strong>9. Diversity, Inclusivity, and Respect</strong></span></h3>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"> In this class, we commit to supporting diversity and inclusion. We strive to construct a safe and inclusive environment by respecting each other’s dignity and privacy. We honor each class member’s experiences, beliefs, perspectives, and backgrounds, regardless of race, religion, language, immigration status, sexual orientation, gender identification, ability status, socio-economic status, national identity, or any other identity markers. </span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Our class meetings are meant to provide safe spaces for free inquiry and open exchange of ideas. Difficult issues may be confronted, and controversial ideas exchanged. While at times it is appropriate to share our beliefs and opinions, we are committed to basing those beliefs on evidence-based thinking. We agree to act and communicate respectfully toward one another, both directly and indirectly, both inside and outside the boundaries of the class. All members of the class contribute to a caring, inclusive learning environment that promotes empathetic listening, encourages productive participation and sharing, and engenders growth among us all. As a classroom community, we share those values. </span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">If you ever have any concerns about the classroom climate, please let me know. Your suggestions about how to reinforce the values of diversity and inclusion are encouraged and appreciated. I hope that we will continuously reflect upon our class processes so that we can build an inclusive intellectual community where all feel valued and supported in our learning. </span><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"></span></p>
+</li>
+</ul>
+<hr/>
+<h3 id="harassment"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><strong>10. Sexual Harassment Statement</strong></span></h3>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Instructor and TAs are Responsible Employees and must report sexual misconduct to administrative officials</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Confidential reporting options are available on campus</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Refer to the Sexual Misconduct Policy: <a href="http://codeofconduct.gsu.edu/">GSU Student Code of Conduct</a></span></p>
+</li>
+</ul>
+<hr/>
+<h3 id="accommodations"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><strong>11. Accommodations Statement</strong></span></h3>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Requests honored only with approved documentation from the Access and Accommodations Center</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Students are responsible for providing accommodation plans to the instructor</span></p>
+</li>
+</ul>
+<hr/>
+<h3 id="environment"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><strong>12. Classroom Environment</strong></span></h3>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Freedom of expression allowed as long as it does not disrupt class or violate rights of others</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Disruptive behavior includes:</span></p>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Repeated interruptions, phone/electronic device misuse, threats, excessive tardiness</span></p>
+</li>
+</ul>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Threatening or intimidating behavior outside class is also considered disruptive</span></p>
+</li>
+</ul>
+<hr/>
+<h3 id="withdrawal"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><strong>13. Withdrawal Policy</strong></span></h3>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p>A student who withdraws prior to the midpoint in the semester or term will be awarded a “W”. A student who withdraws after the midpoint will automatically receive a “WF.” You are responsible for understanding and adhering to the W limit policy.</p>
+</li>
+</ul>
+<hr/>
+<h3 id="assessment"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><strong>14. Student Assessment</strong></span></h3>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p>Your constructive assessment of this course plays an indispensable role in shaping education at Georgia State. Upon completing the course, please take time to fill out the online course evaluation.</p>
+</li>
+</ul>
+<hr/>
+<h3 id="resources"><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"><strong>15. Campus Resources</strong></span></h3>
+<ul>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Writing Center: 404-413-5840</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Counseling and Testing Center: 404-413-1640 (24/7 emergency support available)</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Access and Accommodations Center: <a href="https://access.gsu.edu/">https://access.gsu.edu/</a>, 404-413-1560</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Dean of Students Office: 404-413-1515</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Suicide Hotline: 404-413-1640</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Domestic Violence Hotline: 404-688-9436</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Grady Rape Crisis Center: 404-616-4861</span></p>
+</li>
+<li style="font-size: 19px; font-family: arial, helvetica, sans-serif;">
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Campus Police: 404-413-3333</span></p>
+</li>
+</ul>
+<footer>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; background: #f9fafc; border: 1px solid rgb(225, 228, 232); border-radius: 10px; padding: 12px 14px; margin-top: 18px; font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><!-- Left -->
+<div style="flex: 1; text-align: left;">⬅️ <strong>Previous Page:</strong> <a href="Course Discussions &amp;amp; Bug Bounty System.html" rel="noopener" target="_self">0.2.1:Course Objectives </a></div>
+<!-- Center -->
+<div style="flex: 1; text-align: center;"><strong>⬆️Go Up-to:</strong> <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-41896995" rel="noopener" target="_self">0.2 Syllabus</a></div>
+<!-- Right -->
+<div style="flex: 1; text-align: right;"><strong>➡️Next Page:</strong> <a href="Essay 1 - Reminder.html" rel="noopener" target="_self">0.2.3: Assignments &amp; Evaluation</a></div>
+</div>
+</footer><footer>© 2026 Georgia State University · PERS 2002</footer></div></body></html>

@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+
+<html><head>
+<style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        color: #202122;
+        line-height: 1.6;
+        margin: 0 20px;
+        background-color: #f4f4f9;
+    }
+
+    h3, p, li {
+        font-size: 19px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+    }
+
+    table th, table td {
+        border: 1px solid #ccc;
+        padding: 10px;
+        text-align: left;
+    }
+
+    table td {
+        background-color: #e9ecef; /* color all rows except header */
+    }
+
+    table tr:first-child td {
+        background-color: #fff; /* keep first row uncolored */
+    }
+
+    a {
+        color: #1a73e8;
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    hr {
+        border: none;
+        border-top: 1px solid #ddd;
+        margin: 25px 0;
+    }
+
+    footer {
+        font-size: 14px;
+        text-align: center;
+        margin: 20px 0;
+        color: #555;
+    }
+
+    .nav-footer {
+        display: flex;
+        justify-content: space-between;
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 12px 14px;
+        margin-top: 18px;
+        font-size: 14px;
+    }
+
+    .nav-footer div:first-child { text-align: left; }
+    .nav-footer div:last-child { text-align: right; }
+
+    @media (max-width: 768px) {
+        .nav-footer { flex-direction: column; text-align: center; }
+        .nav-footer div { margin: 5px 0; }
+    }
+</style>
+</head><body style="color: rgb(32, 33, 34); font-family: undefined;"><h2 style="text-align: center;"><span style="color: #004489;"><span style="font-family: arial, helvetica, sans-serif; font-size: 32px;">EXPECTATIONS</span> </span></h2>
+<p><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">I want students to learn essential information, develop some of the skills they have mastered and acquire informed perspectives. Using various teaching techniques, I seek to promote students’ learning and success. I seek to guide and motivate students and outline the body of knowledge to be learned. I aim to teach, but only students can learn. Knowing what I expect of students may help to maximize learning opportunities. I expect students to: </span></p>
+<ul>
+<li><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Be informed about course policies provided in the syllabus and the policies of the Student Code of Conduct.</span></li>
+<li><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Treat them and fellow students with courtesy, tolerance and respect and refrain from behaviors that may distract others. All students deserve a positive learning environment.</span></li>
+<li><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Seek help from them when needed and use the resources provided by the university. </span></li>
+<li><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Study course material routinely after each meeting.</span></li>
+<li><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Stick to a regular study schedule and avoid cramming.</span></li>
+<li><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Submit finished assignments on time and avoid postponing work on assignments.</span></li>
+<li><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Set realistic academic goals and schedules for themselves, particularly if they have other responsibilities such as work and family.</span></li>
+<li><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Select an academic load whose demands do not exceed their available time and energy.</span></li>
+<li><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Let no temptation cause them to surrender their integrity. </span><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"></span><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;"></span><span style="font-size: 19px; font-family: arial, helvetica, sans-serif;">Source: GSU Student Handbook at <a href="https://studenthandbook.gsu.edu/information-for-new" rel="noopener" target="_blank">https://studenthandbook.gsu.edu/information-for-new-</a>students/faculty-expectations/ (downloaded 11 August 2019) </span></li>
+</ul>
+<footer>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; background: #f9fafc; border: 1px solid rgb(225, 228, 232); border-radius: 10px; padding: 12px 14px; margin-top: 18px; font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><!-- Left -->
+<div style="flex: 1; text-align: left;">⬅️ <strong>Previous Page:</strong> <a href="0.2.3 Assignments &amp; Evaluation Criteria.html" rel="noopener" target="_self">0.2.3 Assignments &amp; Evaluation</a></div>
+<!-- Center -->
+<div style="flex: 1; text-align: center;"><strong>⬆️Go Up-to:</strong> <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-41896995" rel="noopener" target="_self">0.2 Syllabus</a></div>
+<!-- Right -->
+<div style="flex: 1; text-align: right;"><strong>➡️Next Page:</strong> <a href="0.2.5 Tentative Course Schedule.html" rel="noopener" target="_self">0.2.5 Tentative Course Schedule</a></div>
+</div>
+</footer><footer>© 2026 Georgia State University · PERS 2002</footer></body></html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PERS 2002 Instructor and TA Office Hours</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    line-height: 1.6;
+    background-color: #f4f7f9;
+    color: #1f2933;
+  }
+
+  h1, h2, h3 {
+    color: #1d3557;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 24px;
+    font-size: 16px;
+  }
+
+  th, td {
+    border: 1px solid #cbd5e1;
+    padding: 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    background-color: #e9ecef;
+    font-weight: bold;
+  }
+
+  tr:nth-child(even) {
+    background-color: #f8fafc;
+  }
+
+  .section-box {
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    padding: 18px;
+    margin-bottom: 24px;
+  }
+
+  .note-box {
+    background-color: #f9fafb;
+    border: 1px solid #d1d5db;
+    border-left: 4px solid #1d3557;
+    padding: 14px 18px;
+    font-size: 15px;
+  }
+
+  footer {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #4b5563;
+  }
+</style>
+</head><body><h1>PERS 2002: Instructor and Teaching Assistant Office Hours</h1>
+<p>This page provides the official office hours for the instructor and teaching assistants for this course. Office hours are the primary opportunity to ask questions about course content, assignments, exams, and overall progress in the class.</p>
+<div class="note-box"><strong>Important:</strong> Office hours are intended for conceptual questions, clarification, and guidance. Questions about grading should reference specific parts of your submission.</div>
+<h2>Instructor Office Hours</h2>
+<div class="section-box">
+<table>
+<thead>
+<tr>
+<th style="width: 20%;">Instructor</th>
+<th style="width: 20%;">Day</th>
+<th style="width: 20%;">Time</th>
+<th style="width: 20%;">Location</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stephen H. Shore</td>
+<td>Wed</td>
+<td>10:00am - 11:00am</td>
+<td>Webex</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Teaching Assistant Office Hours</h2>
+<div class="section-box">
+<table style="width: 100.023%; height: 118.4px;">
+<thead>
+<tr style="height: 39.4667px;">
+<th style="width: 20%;">Teaching Assistant</th>
+<th style="width: 20%;">Day</th>
+<th style="width: 20%;">Time</th>
+<th style="width: 20%;">Location</th>
+</tr>
+</thead>
+<tbody>
+<tr style="height: 39.4667px;">
+<td style="width: 20%;">Abbad Ali</td>
+<td style="width: 20%;">Mon &amp; Wed</td>
+<td style="width: 20%;">11:00am  - 11:30am</td>
+<td style="width: 20%;"><a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=lti&amp;rcode=usgx-43275316&amp;srcou=3527561" rel="noopener" target="_blank">Webex</a></td>
+</tr>
+<tr style="height: 39.4667px;">
+<td style="width: 20%;">Soyug</td>
+<td style="width: 20%;"></td>
+<td style="width: 20%;"></td>
+<td style="width: 20%;">Webex</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Additional Notes</h2>
+<div class="section-box">
+<ul>
+<li>Office hours are first come, first served unless otherwise stated.</li>
+<li>You do not need an appointment unless explicitly noted.</li>
+<li>If you cannot attend scheduled office hours, you may email to request an alternative time.</li>
+<li>Please review the relevant lesson material before attending office hours.</li>
+</ul>
+</div>
+<footer>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; background: #f9fafc; border: 1px solid rgb(225, 228, 232); border-radius: 10px; padding: 12px 14px; margin-top: 18px; font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><!-- Left -->
+<div style="flex: 1; text-align: left;">⬅️ <strong>Previous Page:</strong> <a href="Lessom 3.2 Normal vs Existential Risks.html" rel="noopener" target="_self">0.2.5 Tentative Course Schedule</a></div>
+<!-- Center -->
+<div style="flex: 1; text-align: center;"><strong>⬆️Go Up-to:</strong> <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-41896995" rel="noopener" target="_self">0.2 Syllabus</a></div>
+<!-- Right -->
+<div style="flex: 1; text-align: right;"><strong>➡️Next Page:</strong> <a href="Lesson 1 Assignments &amp;amp; Required Tasks.html" rel="noopener" target="_self">0.3 Welcome Survey</a></div>
+</div>
+</footer><footer>© 2026 Georgia State University · PERS 2002</footer></body></html>

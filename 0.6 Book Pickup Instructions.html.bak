@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>Book Access Instructions</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f7f7f7;
+    color: #202122;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+  }
+
+  h1 {
+    text-align: center;
+    color: #003366;
+    border-bottom: 3px solid #003366;
+    padding-bottom: 6px;
+    margin-bottom: 24px;
+  }
+
+  .info-box {
+    background: #eef6ff;
+    border: 1px solid #bcd7ff;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+  }
+
+  .info-box h2 {
+    margin-top: 0;
+    color: #003366;
+  }
+
+  .option-box {
+    background: #ffffff;
+    border-left: 6px solid #18507C;
+    padding: 18px;
+    margin-bottom: 25px;
+    border-radius: 6px;
+  }
+
+  .option-box h3 {
+    margin-top: 0;
+    color: #18507C;
+  }
+
+  .details {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+  }
+
+  .details h3 {
+    margin-top: 0;
+    color: #18507C;
+  }
+
+  iframe {
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    border: 0;
+  }
+
+  .map {
+    margin: 20px 0;
+    text-align: center;
+  }
+</style>
+</head><body><h1>Accessing Your Course Textbook</h1>
+<div class="info-box">
+<p>Each student will receive access to a personal copy of <strong><em>The Precipice</em></strong> for this course. Since this is an asynchronous online class, you now have <strong>two ways</strong> to get your book:</p>
+</div>
+<!-- Option A -->
+<div class="option-box">
+<h3>Option A: Pick Up a Free Physical Copy (Recommended if you are near Atlanta)</h3>
+<p>You may pick up a free, university-provided physical copy during the <strong>first two weeks of the semester</strong>.</p>
+<p>The book is yours to keep after the class is finished.</p>
+<p><strong>Pickup Location:</strong><br/>35 Broad Street Building<br/>Downtown Atlanta Campus<br/>11th Floor<br/>Office: Admin Office - <span data-teams="true">Carmen Brown and Paizlei Mobley</span> </p>
+<h4>Pickup Hours</h4>
+<ul>
+<li>Monday–Friday</li>
+<li>10:00 AM–12:00 PM</li>
+<li>1:00 PM–4:00 PM</li>
+</ul>
+<p><strong>Bring your Panther ID.</strong></p>
+<div class="map">
+<h4>Location on Google Maps</h4>
+<iframe src="https://www.google.com/maps?q=35+Broad+Street+NW,+Atlanta,+GA&amp;output=embed"></iframe></div>
+</div>
+<!-- Option B -->
+<div class="option-box">
+<h3>Option B: Purchase Your Own Copy Online</h3>
+<p>If you do not live near Atlanta or prefer not to travel, you may <strong>purchase your own copy of the physical book through the online retailer of your choice at your own expense</strong>. Any edition is acceptable, though we will use page numbers associated with the paperback physical book  We recommend the physical paperback book for this reason. It is your responsibility to figure out the page numbers if you use a different edition or version.</p>
+<p><strong>Suggested retailer:</strong><br/><a href="https://www.amazon.com/Precipice-Existential-Risk-Future-Humanity/dp/031648492X" rel="noopener" target="_blank"> Buy <em>The Precipice</em> on Amazon </a></p>
+<p>Students completing the course fully online from outside Atlanta are encouraged to use this option.</p>
+</div>
+<!-- Notes -->
+<div class="details">
+<h3>Additional Notes</h3>
+<ul>
+<li>Please choose whichever option works best for your circumstances.</li>
+<li>If you have accessibility needs related to book pickup, email the instructor in advance.</li>
+</ul>
+</div>
+<footer>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; background: #f9fafc; border: 1px solid rgb(225, 228, 232); border-radius: 10px; padding: 12px 14px; margin-top: 18px; font-family: Arial, Helvetica, sans-serif; font-size: 14px;">
+<div style="flex: 1; text-align: left;">⬅️ <strong>Previous Page:</strong> <a href="Assignment Upload a Selfie with The Precipice.html" rel="noopener" target="_self"> 0.5: Meet Your TA </a></div>
+<div style="flex: 1; text-align: center;"><strong>⬆️Go Up-to:</strong> <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-41830182" rel="noopener" target="_self"> Welcome Module 0 </a></div>
+<div style="flex: 1; text-align: right;"><strong>➡️Next Page:</strong> <a href="Course Discussions &amp;amp; Bug Bounty System.html" rel="noopener" target="_self">0.7 - Content Warning</a></div>
+</div>
+</footer><footer>© 2026 Georgia State University · PERS 2002</footer></body></html>

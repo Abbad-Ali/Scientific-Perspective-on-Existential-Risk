@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="ie=edge" http-equiv="x-ua-compatible"/>
+<title>Meet Your Facilitator</title>
+<meta content="" name="description"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- Bootstrap CDN CSS -->
+<link href="/shared/Daylight_HTML_Template/module_templates/../assets/thirdpartylib/bootstrap-3.3.6/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Course Styles -->
+<link href="/shared/Daylight_HTML_Template/module_templates/../assets/css/main.min.css" rel="stylesheet"/> </head><body class="content layout-2" role="document"><div class="container-fluid"><main>
+<div class="banner-img"><img alt="banner" src="/shared/Daylight_HTML_Template/module_templates/../assets/img/banner_02.jpg"/></div>
+<div class="row">
+<div class="col-sm-offset-1 col-xs-offset-1 col-xs-10">
+<h1>Meet Your Professor</h1>
+<h2>Shore's Bio</h2>
+<div class="row bottom-md">
+<div class="col-xs-12 col-sm-8">
+<p>Stephen H. Shore is the Department Chair and a Professor in the Department of Risk Management and Insurance at Georgia State University’s Robinson College of Business. He holds the R. Means Davis Professorship and the Kenneth Black Chair.</p>
+<p><br/>Prior to joining the Georgia State faculty, Shore served on the faculty at the Wharton School of the University of Pennsylvania’s Department of Insurance and Risk Management (2003-2007) and the Johns Hopkins University Department of Economics (2007-2011); he served as a Deputy Assistant Secretary of the Treasury in the Office of Economic Policy (2011-2012). While at Treasury, Shore was involved in the development and evaluation of programs to assist homeowners in the wake of the housing crisis.</p>
+<p></p>
+<p>Shore holds an undergraduate degree in economics from Princeton University (1998), where he graduated with highest honors; he holds a Ph.D. in economics from Harvard University (2003). Shore’s research has been published in a variety of leading journals including the Review of Economics and Statistics, the Review of Financial Studies, the Journal of the American Statistical Association, the Journal of Business and Economic Statistics, the Journal of Human Resources, and the Journal of Financial and Quantitative Analysis.</p>
+<p><br/>Shore’s research focuses on individuals’ income risk and consumer credit risk. Because income risk cannot be observed directly, researchers frequently look at income volatility – the variance of individuals’ income changes over time – as a useful proxy for income risk. Shore’s work has quantified variation in income volatility, both between individuals and over time. He has also identified sources of that variation, ranging from the role of parental influence or career choices to the importance of business cycles. Shore’s more recent work has evaluated programs to mitigate consumer credit delinquency and explored the role of financial contract features such a minimum payments, interest rates, and negative equity on consumers’ mortgage and credit card delinquency.</p>
+<p>For more information, see Shore's <a href="https://sites.google.com/site/stephenhshore/" rel="noopener" target="_blank">website</a> and <a href="https://sites.google.com/site/stephenhshore/curriculum-vitae" rel="noopener" target="_blank">c.v.</a></p>
+<p></p>
+<h3>Contact Info</h3>
+<p>Email: <a href="mailto:xxx.xxx@xxx.com">sshore@gsu.edu</a></p>
+<p>Office Hours: Wednesdays 10-11am (except 1/14), Shore's Office 11th Floor 35 Broad St or on Webex (click collaboration tab above and click office hours)</p>
+</div>
+<div class="col-xs-12 col-sm-4">
+<figure><img alt="Shore Headshot" data-d2l-editor-default-img-style="true" src="/content/enforced2/3416388-CO.090.GSRS.PERS2001.92555.20262/shore_headshot_2019.jpg" style="max-width: 100%;" title="Shore Headshot"/><br/>
+<figcaption>Stephen H. Shore</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<footer>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; background: #f9fafc; border: 1px solid rgb(225, 228, 232); border-radius: 10px; padding: 12px 14px; margin-top: 18px; font-family: Arial, Helvetica, sans-serif; font-size: 14px;"><!-- Left -->
+<div style="flex: 1; text-align: left;">⬅️ <strong>Previous Page:</strong> <a href="Major Ethical Theories.html" rel="noopener" target="_self">0.3 Welcome Survey</a></div>
+<!-- Center -->
+<div style="flex: 1; text-align: center;"><strong>⬆️Go Up-to:</strong> <a href="/d2l/common/dialogs/quickLink/quickLink.d2l?ou=3527561&amp;type=content&amp;rcode=usgx-41830182" rel="noopener" target="_self">Welcome Module 0</a></div>
+<!-- Right -->
+<div style="flex: 1; text-align: right;"><strong>➡️Next Page:</strong> <a href="Module 1 Introduction B.html" rel="noopener" target="_self">0.5: Meet Your TA</a></div>
+</div>
+</footer><footer>© 2026 Georgia State University · PERS 2002</footer></main></div>
+<!-- jQuery local fallback (Bootstrap Dependency) -->
+<p>
+<script src="/shared/Daylight_HTML_Template/module_templates/../assets/thirdpartylib/jquery/jquery-1.11.3.min.js"></script>
+</p>
+<!-- Bootstrap CDN JS -->
+<p>
+<script src="/shared/Daylight_HTML_Template/module_templates/../assets/thirdpartylib/bootstrap-3.3.6/js/bootstrap.min.js"></script>
+</p>
+<!-- SVG Fallback JS -->
+<p>
+<script src="/shared/Daylight_HTML_Template/module_templates/../assets/thirdpartylib/svg4everybody/svg4everybody.min.js"></script>
+</p>
+<!-- Course Scripts -->
+<p>
+<script src="/shared/Daylight_HTML_Template/module_templates/../assets/js/main.min.js"></script>
+</p></body></html>
